@@ -12,4 +12,4 @@
 
 Για καθένα καθηγητη υπάρχει ο τίτλος του (`name`). Να σημειωθεί ότι το `name` είναι αυτό που θα φαίνεται στο footer και πουθενά αλλού. Ως `url` μπαίνει το `ref` του αντικειμένου αν υπάρχει. Αν ο σύνδεσμος δείχνει έκτος του site τότε το πεδίο `external` παίρνει την τιμή `true`.
 
-Χρήσιμοι σύνδεσμοι: [αρχικό issue](https://github.com/ioniodi/site-gr/issues/67)
+Χρήσιμοι σύνδεσμοι: [αρχικό issue](https://github.com/ioniodi/site-gr/issues/67) και [εδώ](https://github.com/ioniodi/site-gr/issues/108)
